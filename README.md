@@ -69,11 +69,9 @@ I also build developer tools, games and projects around coffee.
 
 I've made games with Raylib-cs, Godot, Unity and LÖVE.
 
-<a href="https://chibola.xyz"><img src="assets/chibola.webp" width="49%" alt="Chibola gameplay: guardians defending the path in Barranca del Rebote"></a>
-<a href="https://play.tavo.dev"><img src="assets/play-tavo-dev.webp" width="49%" alt="play.tavo.dev home page featuring Fukasos"></a>
+<a href="https://play.tavo.dev"><img src="assets/play-tavo-dev.webp" alt="play.tavo.dev home page featuring Cafelov"></a>
 
-- [Chibola](https://chibola.xyz): A tower defense game where the chibolas come rolling downhill and your guardians have to stop them. For Windows, Mac and Linux.
-- [play.tavo.dev](https://play.tavo.dev): On play.tavo.dev I post the experimental games I make with AI. They run in the browser.
+- [TAVODEV GAMES](https://play.tavo.dev): TAVODEV GAMES is my independent game studio. Its games are on play.tavo.dev: almost all of them play free in the browser, with no ads, and Chibolastic is on Google Play.
 
 And one that isn't ready yet: Japonito, an app for learning hiragana in Spanish. I'm making it because I'm learning too.
 
