@@ -2,7 +2,7 @@
 
 # Hi, I'm Tavo.
 
-I have a coffee bar in Villahermosa, Mexico, and I build the software it uses to take payments. I also make video games and videos that explain AI.
+My name is Gustavo Jiménez and online I go by tavodev. I have a coffee bar in Villahermosa, Mexico, and I build the software it uses to take payments. I also make video games and videos that explain AI.
 
 I've been programming for more than ten years. If your business needs custom software, let's talk.
 
