@@ -1,7 +1,8 @@
 # Mantenimiento del perfil
 
-El `README.md` de este repo es el perfil de github.com/tavodev. Copia el texto en inglés de tavo.dev
-(repo `tavodevlanding`, archivo `src/i18n/en.ts`) y sus capturas (`src/assets/img/`).
+El `README.md` de este repo es el perfil de github.com/tavodev. Se genera desde
+tavo.dev (repo `tavodevlanding`), con el texto en inglés de `src/i18n/en.ts` y las capturas de `src/assets/img/`.
+No lo edites a mano: el siguiente `npm run perfil` borraría el cambio.
 
 ## Token de las estadísticas
 
@@ -35,6 +36,7 @@ Cambiar solo los scopes de un token classic no cambia su valor: no hace falta vo
 
 ## Cuando cambie tavo.dev
 
-Este README no se actualiza solo. Si cambia el texto en inglés o una captura de la landing, copiar el
-cambio aquí. Las capturas van en `assets/` con el mismo nombre; las que van en pareja deben tener la
-misma proporción para que queden alineadas (Leviatán lleva relleno transparente para igualar a Soji).
+En `tavodevlanding`, correr `npm run perfil`: escribe el `README.md` y copia las capturas a `assets/`. Después,
+hacer `git pull` aquí (el workflow sube commits cada día), revisar el resultado, hacer commit y push.
+`npm run vigencia` avisa si este README quedó atrás. Lo que solo existe aquí (insignias, iconos y
+estadísticas) está en `scripts/perfil.mjs` de ese repo.
